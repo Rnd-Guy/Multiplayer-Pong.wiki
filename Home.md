@@ -12,4 +12,4 @@ Online multiplayer: Arrow keys to control the paddle. The host uses the left pad
 
 
 Preview images:
-[[Multiplayer-Pong/Images/Gameplay.PNG]]
+[[https://github.com/Rnd-Guy/Multiplayer-Pong/blob/master/Images/Gameplay.PNG]]
